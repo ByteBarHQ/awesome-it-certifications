@@ -12,6 +12,7 @@ Start with the official exam objectives for your exam (they're the blueprint eve
 - [Professor Messer](https://www.professormesser.com/) — free full-length video courses for A+, Network+, and Security+
 - [ByteBar free resources: Security+ SY0-701 resources](https://github.com/ByteBarHQ/security-plus-sy0-701-resources) — Security+ study materials
 - [ByteBar free resources: Network+ N10-009 cheat sheet](https://github.com/ByteBarHQ/network-plus-n10-009-cheat-sheet) — quick-reference cheat sheet for Network+
+- [NextGenCertPrep Security+ ports quiz](https://nextgencertprep.com/tools/common-ports-quiz/) - ten questions with explanations, a searchable protocol table and a printable worksheet
 
 ## Cisco
 
